@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Тест Яндекс Метрики</title>
+    <!-- СЮДА ВСТАВЬТЕ КОД СЧЕТЧИКА ЯНДЕКС МЕТРИКИ -->
+</head>
+<body>
+    <h1>Тестовый стенд для Яндекс Метрики</h1>
+    
+    <!-- Кнопка для проверки цели по клику или JavaScript-событию -->
+    <button id="test-btn" onclick="ym(XXXXXXXX, 'reachGoal', 'test_click'); alert('Цель отправлена!');">
+        Тестовая кнопка (JS-цель)
+    </button>
+
+    <br><br>
+
+    <!-- Форма для проверки цели "Отправка формы" -->
+    <form id="test-form" onsubmit="event.preventDefault(); alert('Форма отправлена');">
+        <input type="text" placeholder="Введите текст" required>
+        <button type="submit">Отправить форму</button>
+    </form>
+</body>
+</html>
