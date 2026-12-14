@@ -1,36 +1,149 @@
-<!DOCTYPE html>
-<html lang="ru">
-<head>
-    <meta charset="UTF-8">
-    <title>Тест Яндекс Метрики</title>
-    <!-- Yandex.Metrika counter -->
-<script type="text/javascript">
-    (function(m,e,t,r,i,k,a){
-        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
-        m[i].l=1*new Date();
-        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
-        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
-    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=115086105', 'ym');
-
-    ym(115086105, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
-</script>
-<noscript><div><img src="https://mc.yandex.ru/watch/115086105" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
-<!-- /Yandex.Metrika counter -->
-</head>
-<body>
-    <h1>Тестовый стенд для Яндекс Метрики</h1>
-    
-    <!-- Кнопка для проверки цели по клику или JavaScript-событию -->
-    <button id="test-btn" onclick="ym(XXXXXXXX, 'reachGoal', 'test_click'); alert('Цель отправлена!');">
-        Тестовая кнопка (JS-цель)
-    </button>
-
-    <br><br>
-
-    <!-- Форма для проверки цели "Отправка формы" -->
-    <form id="test-form" onsubmit="event.preventDefault(); alert('Форма отправлена');">
-        <input type="text" placeholder="Введите текст" required>
-        <button type="submit">Отправить форму</button>
-    </form>
-</body>
-</html>
+[index(1).html](https://github.com/user-attachments/files/36340648/index.1.html)
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Стенд Яндекс Метрики</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f9;color:#172137;font:15px/1.48 system-ui,Arial,sans-serif}header{background:#111e36;color:white}nav,main,footer{width:min(1170px,92%);margin:auto}nav,.row,.bar{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.bar,nav{justify-content:space-between}nav{padding:18px 0}nav b{font-size:18px;letter-spacing:-.6px}.logo{display:flex;gap:3px;align-items:end;background:#4ce1bd;padding:8px;border-radius:10px}.logo i{background:#10213a;width:5px;border-radius:2px;height:10px}.logo i+i{height:16px}.logo i:last-child{height:21px}
+main{padding:32px 0}h1,h2,h3,p{margin:0}h1{font-size:clamp(28px,4vw,42px);letter-spacing:-1.6px;line-height:1.2}h2{font-size:20px;letter-spacing:-.6px}h3{font-size:16px}p,small,footer{color:#596781}p{margin:8px 0 16px}small{font-size:13px}button,a,input,select,textarea{font:inherit;border-radius:10px;padding:10px 14px;border:1px solid #d8dfeb;background:white;color:inherit;max-width:100%}button,a{cursor:pointer;font-size:14px;font-weight:600;text-decoration:none;display:inline-block}button:hover,a:hover{background:#e8eefb;border-color:#94a7cb}.primary{background:#315ae4;color:white;border-color:#315ae4}.primary:hover{background:#2344be}button:disabled{opacity:.48;cursor:default}nav a{background:#223352;border-color:#354663}nav small{color:#c0cce0}#status{font-size:13px;background:#273956;padding:7px 12px;border-radius:20px}#status:before{content:'●';color:var(--light,#ffc964);margin-right:7px}
+.grid{display:grid;grid-template-columns:minmax(0,1.62fr) minmax(0,1fr);gap:22px;align-items:start}.stack{display:grid;gap:16px;min-width:0}section,aside,details.guide{background:white;padding:23px;border:1px solid #dfe5ef;border-radius:18px;min-width:0}aside{position:sticky;top:14px}section h2:before{content:attr(data-n);display:inline-block;font:600 13px monospace;color:#315ae4;background:#edf1ff;border-radius:9px;padding:8px;margin-right:12px;vertical-align:2px}
+.guide{margin:4px 0 20px;padding:15px 20px!important}summary{cursor:pointer;font-weight:600}code,.mono{font:13px/1.6 Consolas,monospace;overflow-wrap:anywhere}code{color:#284ab9;background:#edf2ff;padding:3px 6px;border-radius:5px}label{display:block;font-size:14px;font-weight:600;margin:14px 0 6px}input,select{width:100%;min-width:0}.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}form button{margin-top:14px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:16px 0}.stats div{background:#f3f6fb;padding:10px;border-radius:10px}.stats b{display:block;font-size:23px}.stats small{font-size:12px}#log{height:clamp(190px,40vh,490px);overflow:auto;margin:12px 0;border-block:1px solid #edf0f6}#log details{padding:11px 0;border-bottom:1px solid #edf0f6}#log summary{display:flex;justify-content:space-between;gap:6px;align-items:center;overflow-wrap:anywhere;font-size:14px}#log small{display:block;font-weight:400}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;background:#f5f7fb;padding:10px;border-radius:9px}.ok{color:#007859}.err{color:#b73732}.product{display:flex;align-items:center;gap:15px;background:#f1f5ff;padding:14px;border-radius:14px;margin-bottom:15px}.product svg{width:78px;flex:none}.product b{display:block;margin-top:5px}.line{height:6px;border-radius:6px;background:#e6ecf6;overflow:hidden;margin:12px 0}.line i{display:block;height:100%;background:#315ae4;width:0}#notice{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#122039;color:white;border-radius:12px;padding:12px 18px;z-index:5;width:max-content;max-width:94%;pointer-events:none}footer{padding:0 0 40px}#goals{display:grid;grid-template-columns:auto 1fr;gap:8px;align-items:center}#goals code{justify-self:start}#mobile{display:none}#mode{max-width:480px}a.link{color:#2950cb;border:none;padding:0}#cart{margin:12px 0}output{display:block;margin-top:8px}li{margin:8px 0}
+@media(max-width:850px){.grid,.pair{grid-template-columns:1fr}.pair{gap:0}aside{position:static}#mobile{display:block}.stack{gap:12px}section,aside{padding:17px}main{padding:22px 0}nav{gap:12px}#goals{grid-template-columns:1fr}#log{height:340px}input,select{font-size:16px}}
+</style></head><body>
+<header><nav><div class="row"><span class="logo"><i></i><i></i><i></i></span><b>Яндекс Метрика</b><small>№ 115086105</small></div><div class="row"><span id="status">Запуск</span><a id="mobile" href="#journal">Журнал</a><a id="debug">Отладчик ↗</a></div></nav></header>
+<main><div class="bar"><h1>Проверка событий</h1><button id="switch"></button></div>
+<p id="mode"></p>
+<noscript>Для проверки событий включите JavaScript.</noscript>
+<details class="guide"><summary>Как настроить цели и проверить результат</summary>
+<ol><li>Разместите файл на тестовом сайте по HTTPS. На HTTP и HTTPS по умолчанию работает реальный счётчик. Для репетиции откройте адрес с параметром <code>?demo=1</code>.</li>
+<li>В Метрике выберите счётчик 115086105 → Цели → Добавить цель → JavaScript-событие. Для каждого нужного действия выберите «совпадает» и укажите идентификатор из списка. Для составной цели используйте шаги от product_view до order_complete.</li>
+<li>В настройках счётчика проверьте Вебвизор, карты и электронную коммерцию с контейнером <code>dataLayer</code>. Для проверки автоматических целей создайте отдельно цели на клик по кнопке и отправку формы. Их срабатывание проверяйте в Метрике.</li>
+<li>Включите реальный режим и нажмите «Отладчик». Страница перезагрузится с параметром <code>_ym_debug=2</code>. Выполните действия, сравните идентификаторы и номер счётчика в отладчике. Если нет ответа, проверьте подключение, блокировщики и фильтры счётчика.</li>
+<li>Сверьте визит в отчётах по конверсиям, параметрам визитов, UTM и электронной коммерции после обработки. Для проверки источника откройте тестовую ссылку в новом сеансе. В Вебвизоре найдите запись визита, на картах проверьте клики и прокрутку.</li></ol>
+<h3>Идентификаторы целей</h3><p id="goals"></p><button id="list">Скачать список целей</button> <a class="link" href="https://yandex.ru/support/metrica/ru/general/check-goal" target="_blank" rel="noopener">Справка Яндекса ↗</a></details>
+<div class="grid"><div class="stack">
+<section><h2 data-n="01">Клики и параметры</h2><p>Проверьте простую цель, вариант кнопки и передачу параметров визита.</p>
+<div class="row"><button class="primary" id="test-btn">Тестовая кнопка</button><button id="variant">Вариант B</button><button id="params">Параметры визита</button></div>
+<output id="clicks" class="mono">test_click · 0 кликов</output></section>
+<section><h2 data-n="02">Отправка формы</h2><p>Сначала отправьте пустую форму, затем заполните её. Используйте вымышленные данные.</p>
+<form id="test-form" class="ym-hide-content" novalidate><div class="pair"><div><label for="topic">Тема обращения</label><select id="topic" name="topic"><option value="consultation">Консультация</option><option value="delivery">Доставка</option><option value="return">Возврат</option></select></div><div><label for="msg">Тестовый текст</label><input id="msg" class="ym-disable-keys" required maxlength="80" autocomplete="off" placeholder="Например, тест 123"></div></div>
+<button class="primary">Отправить форму</button> <button type="button" id="fill">Заполнить пример</button><output id="result" aria-live="polite"></output></form>
+<small>Текст не включается в события. Форма работает без сервера.</small></section>
+<section><h2 data-n="03">Покупка в магазине</h2><p>Пройдите путь от просмотра товара до покупки. Для каждого шага можно раскрыть данные в журнале.</p>
+<div class="product"><svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="18" fill="#d6e1ff"/><path d="M19 63V46a31 31 0 0 1 62 0v17" fill="none" stroke="#203460" stroke-width="9"/><g fill="#315ae4" stroke="#203460" stroke-width="4"><rect x="12" y="46" width="25" height="39" rx="11" transform="rotate(-12 25 65)"/><rect x="63" y="46" width="25" height="39" rx="11" transform="rotate(12 75 65)"/></g></svg><div><small>Аудио · H01</small><h3>Наушники Wave</h3><b>4 900 ₽</b></div></div>
+<div class="row"><button id="view">Открыть карточку</button><button id="add" disabled>В корзину +1</button><button id="remove" disabled>Убрать −1</button></div>
+<p id="info" hidden>Беспроводные наушники. До 30 часов работы, зарядка USB-C, цвет синий.</p>
+<div id="cart"></div><div class="row"><button id="checkout" disabled>Оформить заказ</button><button class="primary" id="buy" disabled>Подтвердить покупку</button></div><output id="receipt"></output>
+<small>Оплаты и доставки нет. В реальном режиме сумма попадёт в данные электронной коммерции.</small></section>
+<section><h2 data-n="04">Виртуальные страницы</h2><p>Выберите раздел для отправки просмотра без перезагрузки страницы.</p><div class="row" id="pages"><button data-page="catalog">Каталог</button><button data-page="delivery">Доставка</button><button data-page="contacts">Контакты</button></div><output id="page"></output></section>
+<section><h2 data-n="05">Источники и ссылки</h2><p>Создайте ссылку на текущий стенд с тестовыми UTM-метками. Используйте только названия рекламных кампаний.</p>
+<form id="utm"><div class="pair"><div><label for="source">utm_source</label><input id="source" value="yandex" required></div><div><label for="medium">utm_medium</label><input id="medium" value="cpc" required></div></div><label for="campaign">utm_campaign</label><input id="campaign" value="metrika_test" required><button>Собрать ссылку</button></form><p id="url" class="mono"></p><div class="row"><a id="open" target="_blank" rel="noopener">Открыть ↗</a><button id="copy">Копировать</button><a href="https://ya.ru/" target="_blank" rel="noopener" id="out">Перейти на Яндекс ↗</a><a id="download" download="sample.txt">Скачать TXT</a></div><p id="tags" class="mono"></p></section>
+<section><h2 data-n="06">Вовлечённость</h2><p>Пороговые цели срабатывают один раз за загрузку страницы. Таймер учитывает время на видимой вкладке.</p><div class="bar"><b>Глубина просмотра</b><span id="depth"></span></div><div class="line"><i id="progress"></i></div><small>25% · 50% · 75% · 90% от высоты документа</small><p id="clock"></p><details id="faq"><summary>Как проверить Вебвизор?</summary><p>Прокрутите страницу, откройте карточку, заполните форму и вернитесь вверх. После обработки визита проверьте, как эти действия отображаются в записи. Открытие этого ответа также вызывает цель.</p></details></section>
+</div>
+<aside id="journal"><div class="bar"><h2>Журнал событий</h2><button id="clear">Очистить</button></div>
+<div class="stats"><div><small>Записей</small><b id="total">0</b></div><div><small>JS-целей</small><b id="count">0</b></div><div><small>Ответов JS</small><b id="acks">0</b></div></div>
+<select id="filter" aria-label="Фильтр журнала"><option value="">Все события</option><option>reachGoal</option><option>dataLayer</option><option>hit</option><option>params</option><option>Система</option></select>
+<div id="log"></div><div class="row"><button id="save">Скачать JSON</button><button id="check">Проверить счётчик</button></div>
+<p><small>Нажмите на запись, чтобы увидеть данные. «Ответ JS» означает вызов callback счётчика. Запись в dataLayer подтверждает только добавление в очередь. Поступление данных проверяйте в Метрике.</small></p></aside></div></main>
+<footer>Тестовый стенд · Журнал хранится до перезагрузки. Очистка журнала не удаляет данные из Метрики.</footer><div id="notice" role="status" hidden></div>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), ID=115086105, here=new URL(location.href), online=/^https?:$/.test(location.protocol), demo=!online||here.searchParams.get('demo')==='1';
+const goals={test_click:'Клик по тестовой кнопке',variant_b:'Клик по варианту B',form_start:'Начало заполнения',form_error:'Ошибка формы',form_submit:'Успешная отправка',product_view:'Просмотр товара',add_to_cart:'Добавление в корзину',begin_checkout:'Оформление',order_complete:'Покупка',remove_from_cart:'Удаление товара',external_click:'Внешняя ссылка',file_download:'Клик по скачиванию TXT',faq_open:'Открытие ответа'};
+for(const n of [25,50,75,90])goals['scroll_'+n]='Просмотр '+n+'% страницы';
+for(const n of [15,30,60])goals['time_'+n]='Вкладка видна '+n+' с';
+for(const [key,value] of Object.entries(goals)){const c=document.createElement('code'),v=document.createElement('span');c.textContent=key;v.textContent=value;$('goals').append(c,v)}
+let timer,rows=[],ready=false,blocked=false;
+function toast(t){clearTimeout(timer);$('notice').textContent=t;$('notice').hidden=false;timer=setTimeout(()=>$('notice').hidden=true,2500)}
+function render(){
+ const filtered=rows.filter(r=>!$('filter').value||r.type===$('filter').value);
+ $('total').textContent=rows.length;$('count').textContent=rows.filter(r=>r.type==='reachGoal').length;$('acks').textContent=rows.filter(r=>r.state==='Ответ JS').length;
+ const log=$('log');log.replaceChildren();
+ for(const r of filtered){const d=document.createElement('details'),s=document.createElement('summary'),b=document.createElement('span'),time=document.createElement('small'),state=document.createElement('small'),pre=document.createElement('pre');
+ b.textContent=r.name;time.textContent=new Date(r.time).toLocaleTimeString('ru-RU')+' · '+r.type;b.append(time);state.textContent=r.state;state.className=r.state==='Ответ JS'?'ok':/Ошибка|Нет ответа/.test(r.state)?'err':'';s.append(b,state);pre.textContent=JSON.stringify(r.data,null,2);d.open=!!r.open;d.ontoggle=()=>r.open=d.open;d.append(s,pre);log.append(d)}
+ if(!filtered.length)log.textContent='Нет записей';
+}
+function record(type,name,data={},state=demo?'Демо':'В очереди'){let r={time:new Date().toISOString(),type,name,data,state};rows.unshift(r);render();return r}
+$('filter').onchange=render;$('clear').onclick=()=>{rows=[];render()};
+function save(name,str){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([str],{type:'text/plain;charset=utf-8'}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)}
+$('save').onclick=()=>save('events.json',JSON.stringify({counter:ID,demo,events:rows},null,2));
+$('list').onclick=()=>save('goals.txt',Object.entries(goals).map(x=>x.join(' — ')).join('\n'));
+function status(t,good=false){$('status').textContent=t;$('status').style.setProperty('--light',good?'#4ce1bd':'#ffc964')}
+$('mode').textContent=demo?'Деморежим. События остаются в браузере. '+(!online?'Для связи с Метрикой разместите файл на HTTP или HTTPS.':''):'Реальный режим. Действия и тестовые покупки передаются в ваш счётчик.';
+$('switch').textContent=demo?'Включить счётчик':'Перейти в деморежим';
+$('switch').onclick=()=>{if(!online)return toast('Сначала откройте сайт по HTTP или HTTPS');const u=new URL(here);if(demo)u.searchParams.delete('demo');else{u.searchParams.set('demo','1');u.searchParams.delete('_ym_debug')}location.assign(u)};
+const debug=new URL(here);debug.searchParams.set('_ym_debug','2');debug.searchParams.delete('demo');
+if(!demo)$('debug').href=debug.href;else $('debug').onclick=()=>toast('Отладчик доступен в реальном режиме');
+window.dataLayer=[];
+function check(){
+ if(demo)return toast('Деморежим · запросы отключены');
+ const r=record('Система','getClientID',{},'Ожидание');
+ ym(ID,'getClientID',id=>{if(!id)return;ready=true;blocked=false;status('Счётчик отвечает',true);r.state='Ответ JS';r.data={clientID:'Получен, скрыт'};render()});
+ setTimeout(()=>{if(r.state==='Ожидание'){r.state='Нет ответа';status(blocked?'Ошибка загрузки':'Нет ответа');render()}},8000)
+}
+$('check').onclick=check;
+const config={ssr:true,webvisor:true,clickmap:true,ecommerce:'dataLayer',accurateTrackBounce:true,trackLinks:true};
+if(demo){status('Деморежим');record('Система','init',config)}
+else{
+ window.ym=function(){(ym.a=ym.a||[]).push(arguments)};ym.l=Date.now();
+ const tag=document.createElement('script');tag.async=true;tag.src='https://mc.yandex.ru/metrika/tag.js?id='+ID;
+ const init=record('Система','init',config,'Загрузка');tag.onerror=()=>{blocked=true;status('Ошибка загрузки');init.state='Ошибка';render()};tag.onload=()=>{init.state='Скрипт загружен';render()};
+ ym(ID,'init',{...config,referrer:document.referrer,url:location.href});document.head.append(tag);check()
+}
+function send(type,name,data){
+ const r=record(type,name,data);
+ if(demo)return;
+ const cb=()=>{r.state='Ответ JS';render()};
+ try{
+ if(type==='reachGoal')ym(ID,type,name,data,cb);
+ if(type==='hit')ym(ID,type,data.url,{title:data.title,referer:data.referer,callback:cb});
+ if(type==='params'){ym(ID,type,data);r.state=ready?'Вызов ym':'В очереди';render();return}
+ setTimeout(()=>{if(r.state==='В очереди'){r.state='Нет ответа';render()}},8000)
+ }catch(e){r.state='Ошибка';render()}
+}
+function goal(name,params={}){send('reachGoal',name,{stand:'test',...params});toast((demo?'Демо · ':'Цель · ')+name)}
+let clicks=0;
+$('test-btn').onclick=()=>{goal('test_click',{variant:'A',click_number:++clicks});$('clicks').textContent='test_click · '+clicks};
+$('variant').onclick=()=>goal('variant_b',{variant:'B'});
+$('params').onclick=()=>{send('params','Параметры визита',{stand:'test',segment:'manual',layout:innerWidth<850?'mobile':'desktop'});toast('Параметры добавлены в журнал')};
+let started=false;
+function start(){if(!started){started=true;goal('form_start')}$('result').textContent=''}
+$('test-form').oninput=start;$('fill').onclick=()=>{$('msg').value='Тест 123';start()};
+$('test-form').onsubmit=e=>{e.preventDefault();if(!$('msg').value.trim()){$('result').textContent='Введите тестовый текст.';$('msg').focus();goal('form_error',{reason:'empty'});return}
+ goal('form_submit',{topic:$('topic').value});$('result').textContent='Готово. Тестовая заявка принята.';e.target.reset();started=false};
+const product={id:'H01',name:'Наушники Wave',category:'Аудио',price:4900};
+let qty=0,checkout=false;
+function commerce(action,n,actionField){
+ const item={...product};if(n)item.quantity=n;
+ const payload={ecommerce:{currencyCode:'RUB',[action]:{products:[item],...(actionField?{actionField}:{})}}};
+ record('dataLayer',action,JSON.parse(JSON.stringify(payload)),demo?'Демо':'В очередь');window.dataLayer.push(payload)
+}
+function cart(){ $('cart').textContent='В корзине '+qty+' шт. · '+(qty*product.price).toLocaleString('ru-RU')+' ₽';
+ $('remove').disabled=!qty;$('checkout').disabled=!qty||checkout;$('buy').disabled=!checkout||!qty;$('add').disabled=$('info').hidden||qty>=99}
+cart();
+$('view').onclick=()=>{$('info').hidden=false;commerce('detail');goal('product_view',{sku:product.id});cart()};
+for(const action of ['add','remove'])$(action).onclick=()=>{qty+=action==='add'?1:-1;checkout=false;$('receipt').textContent='';commerce(action,1);goal(action+'_'.concat(action==='add'?'to':'from','_cart'),{sku:product.id,in_cart:qty});cart()};
+$('checkout').onclick=()=>{checkout=true;goal('begin_checkout',{items:qty});$('receipt').textContent='Проверьте сумму и подтвердите покупку.';cart()};
+$('buy').onclick=()=>{if(!checkout||!qty)return;const id='TEST-'+Date.now()+'-'+Math.floor(Math.random()*10000),revenue=qty*product.price;
+ commerce('purchase',qty,{id,revenue});goal('order_complete',{order_price:revenue,currency:'RUB',items:qty});$('receipt').textContent='Заказ '+id+' · '+revenue+' ₽';qty=0;checkout=false;$('info').hidden=true;cart()};
+let previous=location.href;
+$('pages').onclick=e=>{const key=e.target.dataset.page;if(!key)return;const u=new URL(here);u.search='';u.hash='';u.searchParams.set('section',key);
+ if(previous===u.href)return toast('Выберите другой раздел');
+ const title=e.target.textContent;$('page').textContent=title+' · '+({catalog:'В наличии наушники Wave.',delivery:'Самовывоз со склада.',contacts:'Поддержка с 9 до 18 часов.'})[key];
+ send('hit',title,{url:u.href,title,referer:previous});previous=u.href;toast('Просмотр · '+title)};
+const fields=['source','medium','campaign'];
+function build(){const u=new URL(here);u.search='';u.hash='';if(demo)u.searchParams.set('demo','1');for(const k of fields)u.searchParams.set('utm_'+k,$(k).value.trim());$('url').textContent=u.href;$('open').href=u.href}
+build();$('utm').oninput=build;$('utm').onsubmit=e=>{e.preventDefault();build();toast('Ссылка готова')};
+$('tags').textContent='Метки текущего визита · '+([...here.searchParams].filter(([k])=>k.startsWith('utm_')).map(([k,v])=>k+'='+v).join(', ')||'нет');
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('open').href);toast('Скопировано')}catch{const range=document.createRange();range.selectNodeContents($('url'));const s=getSelection();s.removeAllRanges();s.addRange(range);toast('Ссылка выделена. Нажмите Ctrl+C')}};
+$('out').onclick=()=>goal('external_click',{domain:'ya.ru'});
+$('download').href=URL.createObjectURL(new Blob(['Тест Яндекс Метрики'],{type:'text/plain'}));
+$('download').onclick=()=>goal('file_download',{format:'txt'});
+$('faq').ontoggle=()=>{if($('faq').open)goal('faq_open')};
+let depth=0,seconds=0;
+function measure(){const d=Math.min(100,Math.floor(100*(scrollY+innerHeight)/document.documentElement.scrollHeight));
+ for(const n of [25,50,75,90])if(depth<n&&d>=n)send('reachGoal','scroll_'+n,{stand:'test',percent:n});
+ depth=Math.max(depth,d);$('depth').textContent=depth+'%';$('progress').style.width=depth+'%'}
+addEventListener('scroll',measure,{passive:true});addEventListener('resize',measure);measure();
+$('clock').textContent='Время на вкладке · 0 с';
+setInterval(()=>{if(document.hidden)return;seconds++;$('clock').textContent='Время на вкладке · '+seconds+' с';if([15,30,60].includes(seconds))send('reachGoal','time_'+seconds,{stand:'test',seconds})},1000)
+</script></body></html>
